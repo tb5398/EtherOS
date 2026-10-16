@@ -143,3 +143,11 @@ EtherOS ISO
 
 
  im am not 13  no more   i can not change that on the  site  because  i cannot  find the   sites html file on my  server :(
+
+
+
+
+
+
+
+ contact me on discord: fucktard980_29751
