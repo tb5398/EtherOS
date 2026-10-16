@@ -142,4 +142,4 @@ EtherOS ISO
 
 
 
- a song for EtherOS https://youtu.be/muupHD0dUSM?si=exLognSxPlUKmQZ1
+ im am not 13  no more   i can not change that on the  site  because  i cannot  find the   sites html file on my  server :(
