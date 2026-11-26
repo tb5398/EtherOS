@@ -151,3 +151,18 @@ EtherOS ISO
 
 
  contact me on discord: fucktard980_29751
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ take a look at the EtherOS arcive https://github.com/tb5398/the-EtherOS-arcive/tree/main
