@@ -165,6 +165,49 @@ EtherOS ISO
 
 
  take a look at the EtherOS arcive https://github.com/tb5398/the-EtherOS-arcive/tree/main
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  and if you have not checked out etherC https://github.com/tb5398/EtherC-E- 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  this is the repo where you can find the open code https://github.com/tb5398/EtherOS-code
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  and if you want to make a distro for EtherOS go here https://github.com/tb5398/EtherOS-tools-to-make-a-distro-
