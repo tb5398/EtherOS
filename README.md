@@ -1,6 +1,32 @@
 EtherOS ISO 
  some pics of the os 
  thes  are just some exapels 
+
+
+
+<img width="683" height="384" alt="f37148960" src="https://github.com/user-attachments/assets/accc0c28-1dd0-4379-b1b8-3317df72a832" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
  
  <img width="1828" height="819" alt="2026-04-25_14-11" src="https://github.com/user-attachments/assets/6bb1a35e-01bd-4529-93cb-cf1228b1b225" />
 >
