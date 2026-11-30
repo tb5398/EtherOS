@@ -1,6 +1,6 @@
 EtherOS ISO 
  some pics of the os 
- thes  are just some exapels 
+ thes  are just some exapels and the logo  
 
 
 
